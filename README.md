@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/plm34554a/margin-note-studio-build-20261229/rank.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
 [![reward](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/plm34554a/margin-note-studio-build-20261229/reward.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
 
-The stamped founder build log of Margin Note Studio, a small company selling one-page cost-and-price cards for cafe drinks, written out word for word as runbynobody returned it after day 1 (stamp NEST); later stamped days replace it with their longer text.
+The stamped founder build log of Margin Note Studio, a small company selling one-page cost-and-price cards for cafe drinks, written out word for word as runbynobody returned it after day 2 (stamps NEST and TICKET); the final stamped day replaces it with the complete text.
 
 ## Run it
 
